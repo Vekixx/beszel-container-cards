@@ -1,0 +1,7 @@
+{
+  "APP_NAME": "Beszel Container Card",
+  "APP_DESCRIPTION": "One card per Beszel container with CPU and memory percentage; the card includes a full editor (icon, title, description, URLs, remarks, open method, size, group, etc.)",
+  "NETWORK_DESCRIPTION": "Read container lists and metrics from your Beszel Hub (PocketBase API)",
+  "WIDGET_NAME": "Beszel Container Card",
+  "WIDGET_DESCRIPTION": "Show one container status, CPU and memory percentage; right-click -> Widget configuration to edit"
+}

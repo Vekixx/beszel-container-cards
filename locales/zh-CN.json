@@ -1,0 +1,7 @@
+{
+  "APP_NAME": "Beszel容器卡片",
+  "APP_DESCRIPTION": "每张卡片对应一个 Beszel 容器，显示 CPU 与内存百分比；卡片自带完整编辑器（图标、标题、描述、地址、备注、打开方式、尺寸、分组等）",
+  "NETWORK_DESCRIPTION": "访问你的 Beszel Hub（PocketBase API）读取容器清单与指标",
+  "WIDGET_NAME": "Beszel容器卡片",
+  "WIDGET_DESCRIPTION": "每张卡片显示一个容器的状态、CPU 与内存百分比；右键 → 小部件配置编辑卡片"
+}

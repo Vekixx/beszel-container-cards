@@ -1,0 +1,52 @@
+{
+  "appJsonVersion": "1.1",
+  "author": "vekixx",
+  "version": "0.1.0",
+  "entry": "main.js",
+  "icon": "icon.png",
+  "debug": false,
+  "appInfo": {
+    "appName": "Beszel容器卡片",
+    "description": "每张卡片对应一个 Beszel 容器，显示 CPU 与内存百分比；卡片自带完整编辑器（图标、标题、描述、地址、备注、打开方式、尺寸、分组等）",
+    "networkDescription": "访问你的 Beszel Hub（PocketBase API）读取容器清单与指标"
+  },
+  "locales": {
+    "zh-CN": "zh-CN.json",
+    "en-US": "en-US.json"
+  },
+  "defaultLocale": "zh-CN",
+  "permissions": [
+    "network",
+    "dataNode"
+  ],
+  "networkDomains": [
+    "*"
+  ],
+  "dataNodes": {
+    "widgetConfig": {
+      "scope": "user",
+      "isPublic": false
+    }
+  },
+  "microAppId": "vekixx-beszel-container-cards",
+  "apiVersion": "1.0.19",
+  "components": {
+    "pages": {
+      "beszel-card-config": {}
+    },
+    "widgets": {
+      "beszel-card-widget": {
+        "configComponentName": "beszel-card-config",
+        "size": [
+          "1x1",
+          "1x2",
+          "2x2"
+        ],
+        "background": "",
+        "widgetName": "Beszel容器卡片",
+        "widgetDescription": "每张卡片显示一个容器的状态、CPU 与内存百分比；右键 → 小部件配置编辑卡片",
+        "sort": 10
+      }
+    }
+  }
+}
